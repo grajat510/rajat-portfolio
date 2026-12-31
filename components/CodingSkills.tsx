@@ -33,38 +33,6 @@ const CodingSkills = () => {
       status: 'In Progress',
       duration: '8 weeks',
       githubLink: 'https://github.com/grajat510/Grand-Rapids-Realty-Chatbot.git'
-    },
-    {
-      title: 'AI Video & Audio Processing Suite',
-      description: 'Cutting-edge multimedia processing platform leveraging deep learning for automated video analysis, speech recognition, and audio enhancement with real-time capabilities',
-      technologies: ['Python', 'OpenCV', 'FFmpeg', 'PyTorch', 'MoviePy'],
-      status: 'In Progress',
-      duration: '10 weeks',
-      githubLink: 'https://github.com/grajat510/ai_video_audio.git'
-    },
-    {
-      title: 'Interactive Data Visualization Dashboard',
-      description: 'Fully responsive analytics dashboard providing comprehensive insights from massive datasets with dynamic charts, real-time filtering, and interactive data exploration',
-      technologies: ['React', 'Flask', 'MongoDB', 'D3.js', 'Chart.js'],
-      status: 'Completed',
-      duration: '5 weeks',
-      githubLink: 'https://github.com/grajat510/Interactive_Visualisation_Dashboard.git'
-    },
-    {
-      title: 'FastAPI Enterprise Backend',
-      description: 'High-performance RESTful API service with advanced query optimization, secure authentication, and scalable microservices architecture for enterprise applications',
-      technologies: ['FastAPI', 'PostgreSQL', 'JWT', 'Docker', 'Redis'],
-      status: 'Completed',
-      duration: '4 weeks',
-      githubLink: 'https://github.com/grajat510/FastAPI_Project.git'
-    },
-    {
-      title: 'Gericht Restaurant Experience',
-      description: 'Elegant and sophisticated restaurant website featuring immersive UI/UX design, responsive layouts, and modern web technologies for premium dining establishments',
-      technologies: ['React', 'TypeScript', 'SCSS', 'Framer Motion'],
-      status: 'Completed',
-      duration: '3 weeks',
-      githubLink: 'https://github.com/grajat510/gericht-restaurant.git'
     }
   ]
 
@@ -212,8 +180,8 @@ const CodingSkills = () => {
             viewport={{ once: true }}
             className="mb-12"
           >
-            <h3 className="text-2xl font-bold text-secondary-800 mb-8 text-center">Featured Projects</h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <h3 className="text-2xl font-bold text-secondary-800 mb-8 text-center">More Projects</h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {projects.map((project, index) => (
                 <div key={index} className="card p-6 hover:scale-105 transition-transform duration-200">
                   <div className="flex items-center justify-between mb-3">

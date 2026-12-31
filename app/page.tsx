@@ -1,6 +1,7 @@
 import React from 'react'
 import Navigation from '@/components/Navigation'
 import HeroSection from '@/components/HeroSection'
+import CaseStudies from '@/components/CaseStudies'
 import CodingSkills from '@/components/CodingSkills'
 import MechanicalSkills from '@/components/MechanicalSkills'
 import Hobbies from '@/components/Hobbies'
@@ -10,6 +11,7 @@ export default function Home() {
     <main className="min-h-screen">
       <Navigation />
       <HeroSection />
+      <CaseStudies />
       <CodingSkills />
       <MechanicalSkills />
       <Hobbies />

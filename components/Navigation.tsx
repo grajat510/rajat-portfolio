@@ -8,6 +8,7 @@ const Navigation = () => {
 
   const navItems = [
     { name: 'Home', href: '#home' },
+    { name: 'Case Studies', href: '#case-studies' },
     { name: 'Coding Skills', href: '#coding' },
     { name: 'Mechanical Skills', href: '#mechanical' },
     { name: 'Hobbies', href: '#hobbies' },
@@ -42,7 +43,7 @@ const Navigation = () => {
           </div>
           
           {/* Desktop Menu */}
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <div className="ml-10 flex items-baseline space-x-8">
               {navItems.map((item) => (
                 <button
@@ -57,7 +58,7 @@ const Navigation = () => {
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="inline-flex items-center justify-center p-2 rounded-md text-secondary-700 hover:text-primary-600 hover:bg-secondary-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-500"
@@ -73,7 +74,7 @@ const Navigation = () => {
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t border-secondary-200">
               {navItems.map((item) => (
                 <button
